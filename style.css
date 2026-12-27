@@ -6,3 +6,7 @@ footer{display:block}.footer-main{display:flex;align-items:center;justify-conten
 .about{align-items:start}.about .portrait{position:sticky;top:32px}.about-copy>p:not(.eyebrow){line-height:1.85}.moments{padding-top:30px}.moments-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}.moments figure{margin:0;min-width:0;background:#edf1ee;border:1px solid #dbe1de}.moments figure img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#102b34}.moments figcaption{padding:16px 20px;font-size:16px}.moments .section-heading h2{max-width:560px}@media(max-width:760px){.about .portrait{position:relative;top:auto}.moments-grid{grid-template-columns:1fr;gap:24px}.moments{padding-top:15px}.moments .section-heading{margin-bottom:28px}}
 
 .contact .whatsapp{background:#d6f274;display:table;margin:0 auto}.contact .whatsapp-number{font-size:16px;margin:14px 0 24px}.contact a[href*="instagram.com"]{background:transparent;color:white;border:1px solid #8da6af}
+
+/* Retrato completo, sem recorte, em qualquer largura de tela. */
+.about .portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center top}
+.about .portrait span{position:static;display:block;margin:0;background:var(--ink);color:white;padding:18px 20px}
