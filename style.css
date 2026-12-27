@@ -9,4 +9,4 @@ footer{display:block}.footer-main{display:flex;align-items:center;justify-conten
 
 /* Retrato completo, sem recorte, em qualquer largura de tela. */
 .about .portrait img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center top}
-.about .portrait span{position:static;display:block;margin:0;background:var(--ink);color:white;padding:18px 20px}
+.about .portrait{overflow:hidden;border-radius:3px}.about .portrait span{position:absolute;display:block;left:0;right:0;bottom:0;margin:0;background:var(--ink);color:white;padding:18px 20px}
